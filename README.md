@@ -16,7 +16,3 @@ Este repositorio guarda un bosquejo de sintetizador ambiental generativo para Ar
 - Potenciómetros en A0..A7 con 5V/GND.
 - Salida PWM en D3 -> filtro RC / op-amp -> jack.
 
-## Próximo paso
-- Probar en Nano.
-- Ajustar ataque/decay/textura en cada pot.
-- Añadir botón de modo/preset si se desea.
